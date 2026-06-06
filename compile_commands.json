@@ -1,0 +1,82 @@
+[
+  {
+    "file": "main.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-o",
+      "build/main",
+      "main.c",
+      "-I./vendor/glad/include",
+      "-I./vendor/glfw-3.4/include",
+      "-I./vendor/cglm-0.9.6/include",
+      "-Wall",
+      "-Wextra"
+    ],
+    "directory": "/home/umutyalcin/source/umutyalcinn/my-game",
+    "output": "build/main"
+  },
+  {
+    "file": "vendor/glad/src/glad.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-o",
+      "build/main",
+      "vendor/glad/src/glad.c",
+      "-I./vendor/glad/include",
+      "-I./vendor/glfw-3.4/include",
+      "-I./vendor/cglm-0.9.6/include",
+      "-Wall",
+      "-Wextra"
+    ],
+    "directory": "/home/umutyalcin/source/umutyalcinn/my-game",
+    "output": "build/main"
+  },
+  {
+    "file": "utils.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-o",
+      "build/main",
+      "utils.c",
+      "-I./vendor/glad/include",
+      "-I./vendor/glfw-3.4/include",
+      "-I./vendor/cglm-0.9.6/include",
+      "-Wall",
+      "-Wextra"
+    ],
+    "directory": "/home/umutyalcin/source/umutyalcinn/my-game",
+    "output": "build/main"
+  },
+  {
+    "file": "shader.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-o",
+      "build/main",
+      "shader.c",
+      "-I./vendor/glad/include",
+      "-I./vendor/glfw-3.4/include",
+      "-I./vendor/cglm-0.9.6/include",
+      "-Wall",
+      "-Wextra"
+    ],
+    "directory": "/home/umutyalcin/source/umutyalcinn/my-game",
+    "output": "build/main"
+  },
+  {
+    "file": "texture.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-o",
+      "build/main",
+      "texture.c",
+      "-I./vendor/glad/include",
+      "-I./vendor/glfw-3.4/include",
+      "-I./vendor/cglm-0.9.6/include",
+      "-Wall",
+      "-Wextra"
+    ],
+    "directory": "/home/umutyalcin/source/umutyalcinn/my-game",
+    "output": "build/main"
+  }
+]
