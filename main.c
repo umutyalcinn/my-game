@@ -1,4 +1,3 @@
-#include "cglm/cam.h"
 #include "cglm/mat4.h"
 #include "cglm/types.h"
 #include "cglm/util.h"
@@ -51,7 +50,9 @@ int main(int argc, char** argv) {
         printf("Failed to initialize GLAD\n");
     }
 
-    glViewport(0, 0, WINDOW_WIDTH, WINDOW_HEIGHT);
+    int framebuffer_width, framebuffer_height;
+    glfwGetFramebufferSize(window, &framebuffer_width, &framebuffer_height);
+    glViewport(0, 0, framebuffer_width, framebuffer_height);
 
     glfwSetFramebufferSizeCallback(window, framebuffer_size_callback);
 
@@ -112,7 +113,7 @@ int main(int argc, char** argv) {
     glm_translate(view, (vec3) { 0.0f, 0.0f, -3.0f });
 
     mat4 projection = {};
-    glm_perspective(glm_rad(45.0f), (float) WINDOW_WIDTH / (float) WINDOW_HEIGHT, 0.1f, 100.f, projection);
+    glm_perspective(glm_rad(45.0f), (float) framebuffer_width / (float) framebuffer_height, 0.1f, 100.f, projection);
 
     while(!glfwWindowShouldClose(window)) {
         processInput(window);
